@@ -10,7 +10,7 @@ Laravel Tasks je mini task manager aplikacija napravljena u Laravelu (Blade + Br
    *  korisnik ne može edit/delete/toggle tuđe taskove
 *  Toggle done/undo direktno iz liste
 
-# Filteri i UX:
+# Filteri i UX
   *  filter po prioritetu (low, medium, high)
   * filter po statusu (active, done)
   * search po title-u (q)
@@ -20,10 +20,10 @@ Laravel Tasks je mini task manager aplikacija napravljena u Laravelu (Blade + Br
   * highlight search match u title-u
   * flash poruke nakon akcija
 
-# Seed demo podaci:
+# Seed demo podaci
 demo user + seed taskovi
 
-# Testovi:
+# Testovi
 feature testovi za create, auth zaštitu, ownership (403), filtere i toggle
 
 # Tehnički stack
