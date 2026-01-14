@@ -2,10 +2,10 @@
 Laravel Tasks je mini task manager aplikacija napravljena u Laravelu (Blade + Breeze auth). Aplikacija omogućava registraciju i prijavu korisnika, kreiranje i upravljanje taskovima, te osigurava da korisnik može upravljati samo svojim taskovima (Policy/Authorization). Ugrađeni su filteri, pretraga, sortiranje, paginacija, seed demo podaci i Feature testovi.
 
 # Glavne funkcionalnosti
-> Autentikacija: registracija, login, logout (Laravel Breeze)
-> Tasks CRUD: create, list, edit, delete
-> Ownership security:
-   > Task pripada useru preko tasks.user_id
+* Autentikacija: registracija, login, logout (Laravel Breeze)
+*  Tasks CRUD: create, list, edit, delete
+*  Ownership security:
+   Task pripada useru preko tasks.user_id
    > TaskPolicy + @can u Blade-u
    > korisnik ne može edit/delete/toggle tuđe taskove
 > Toggle done/undo direktno iz liste
