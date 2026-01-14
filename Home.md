@@ -5,7 +5,7 @@ Laravel Tasks je mini task manager aplikacija napravljena u Laravelu (Blade + Br
 * Autentikacija: registracija, login, logout (Laravel Breeze)
 *  Tasks CRUD: create, list, edit, delete
 *  Ownership security:
-   Task pripada useru preko tasks.user_id
+   * Task pripada useru preko tasks.user_id
    > TaskPolicy + @can u Blade-u
    > korisnik ne može edit/delete/toggle tuđe taskove
 > Toggle done/undo direktno iz liste
