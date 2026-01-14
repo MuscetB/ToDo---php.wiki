@@ -92,9 +92,11 @@ public function rules(): array
 > }
 * Policy se registrira u AuthServiceProvider.
 
-### U TaskController se koristi: > $this->authorize('update', $task);
+### U TaskController se koristi: 
+> $this->authorize('update', $task);
 
-### U Blade-u se koristi: > @can('update', $task)  ... @endcan
+### U Blade-u se koristi: 
+> @can('update', $task)  ... @endcan
 
 ## Views
 ### resources/views/tasks/ (tipično):
